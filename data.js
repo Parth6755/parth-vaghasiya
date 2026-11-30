@@ -58,6 +58,16 @@ window.PORTFOLIO = {
   // category is used by the filter buttons. image is optional.
   projects: [
     {
+      title: "AngebotsPilot — Agentic Quoting for Machine Shops",
+      description: "Turns a customer email and a technical drawing (PDF or scan) into a checked quote. A LangGraph workflow shows the source of every value, asks a person when email and drawing contradict each other, reaches the ERP through its own MCP server and calculates prices in plain Python without an LLM. Live on Google Cloud Run; 100 synthetic test cases as CI quality gate, all 41 built-in traps detected.",
+      image: "assets/angebotspilot.jpg",
+      tags: ["LangGraph", "MCP", "OpenCV", "FastAPI", "React", "Cloud Run"],
+      category: "Agentic AI",
+      github: "https://github.com/Parth6755/angebotspilot",
+      live: "https://angebotspilot-295866952622.europe-west1.run.app/",
+      featured: true,
+    },
+    {
       title: "NEXUS AI — Agentic Chatbot",
       description: "Agentic AI assistant built with LangGraph that decides when to reason and when to call tools: live web search, stock quotes, weather, and math tools served from a local MCP server. Real-time token streaming with a live tool-call timeline, persistent SQLite memory (search, rename, delete, export chats) and a fully animated Streamlit UI.",
       image: "assets/nexus-ai.jpg",
